@@ -77,6 +77,8 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .err{color:#c0392b;margin:0;min-height:1em}
 .small{font-size:14px}
+.share{margin-top:clamp(36px,5vw,56px);padding-top:28px;border-top:1px solid var(--line);max-width:680px}
+a.btn.ghost{display:inline-flex;align-items:center}
 </style>
 </head>
 <body>
@@ -99,6 +101,17 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 <div class="acts"><button class="btn" type="submit">Send by email</button><button class="btn ghost" type="button" id="copy">Copy text instead</button></div>
 <p class="mut small" id="msg">“Send by email” opens your email app with everything filled in, addressed to Ryan. If that doesn’t work, use “Copy text instead” and paste it into an email to ryanpieters.za@gmail.com or a WhatsApp message.</p>
 </form>
+<section class="share">
+<h2>Know someone else who worked with Ryan?</h2>
+<p>Please pass this page on. Anyone who worked with Ryan can use it.</p>
+<div class="acts">
+<button class="btn" type="button" id="share">Share this page</button>
+<a class="btn ghost" id="wa" target="_blank" rel="noopener" href="https://wa.me/?text=Ryan%20Pieters%20is%20collecting%20recommendations%20from%20people%20he%20has%20worked%20with.%20If%20you%20worked%20with%20him%2C%20it%20takes%20five%20minutes%3A%20https%3A%2F%2Fryanpieters.com%2Frecommend%2F">WhatsApp</a>
+<a class="btn ghost" href="mailto:?subject=Recommendation%20for%20Ryan%20Pieters&amp;body=Ryan%20Pieters%20is%20collecting%20recommendations%20from%20people%20he%20has%20worked%20with.%20If%20you%20worked%20with%20him%2C%20it%20takes%20about%20five%20minutes%3A%20https%3A%2F%2Fryanpieters.com%2Frecommend%2F">Email</a>
+<button class="btn ghost" type="button" id="copylink">Copy link</button>
+</div>
+<p class="mut small" id="smsg">ryanpieters.com/recommend</p>
+</section>
 <script>
 {
 const f=document.getElementById('rf'), err=document.getElementById('err'), msg=document.getElementById('msg');
@@ -116,6 +129,10 @@ ${d.text}
 `;};
 const check=()=>{ if(!f.checkValidity()){err.textContent='Please complete every field and tick the box to agree.'; f.reportValidity(); return false;} err.textContent=''; return true; };
 f.addEventListener('submit',ev=>{ev.preventDefault(); if(!check())return; const d=new FormData(f); location.href='mailto:ryanpieters.za@gmail.com?subject='+encodeURIComponent('Recommendation for Ryan from '+d.get('name'))+'&body='+encodeURIComponent(body()); msg.textContent='Your email app should open now with the recommendation ready to send. Thank you.';});
+const U='https://ryanpieters.com/recommend/', T='Ryan Pieters is collecting recommendations from people he has worked with. If you worked with him, it takes about five minutes.', sm=document.getElementById('smsg');
+const cp=async()=>{try{await navigator.clipboard.writeText(U); sm.textContent='Link copied: '+U;}catch(e){sm.textContent='Copy this link: '+U;}};
+document.getElementById('copylink').addEventListener('click',cp);
+document.getElementById('share').addEventListener('click',async()=>{ if(navigator.share){try{await navigator.share({title:'Recommend Ryan Pieters',text:T,url:U});}catch(e){}} else cp(); });
 document.getElementById('copy').addEventListener('click',async()=>{ if(!check())return; try{await navigator.clipboard.writeText(body()); msg.textContent='Copied. Paste it into an email to ryanpieters.za@gmail.com or a WhatsApp message to Ryan. Thank you.';}catch(e){msg.textContent='Copy was blocked by your browser. Please use “Send by email” instead.';} });
 }
 </script>
