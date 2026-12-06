@@ -59,8 +59,16 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 @media(max-width:700px){.hero{grid-template-columns:1fr}.portrait{order:-1;justify-self:start}.portrait img{width:150px;height:150px;border-width:4px}}
 @media (prefers-reduced-motion:no-preference){article{transition:border-color .3s}article:target{border-color:var(--gold)}}
 </style>
+<style id="navcss">.topnav{background:var(--navy);padding:0 max(5vw,16px);border-bottom:1px solid #1d2c55}
+.topnav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;min-height:56px;max-width:1100px}
+.topnav b{font:800 17px Montserrat,sans-serif;color:#fff;margin-right:auto}
+.topnav a{color:#dfe5f2;text-decoration:none;font:600 14.5px Montserrat,sans-serif;padding:14px 0;border-bottom:2px solid transparent}
+.topnav a[aria-current]{color:#fff;border-color:var(--gold)}
+.topnav a:hover{color:#fff}
+@media(max-width:600px){.topnav b{width:100%;padding-top:12px}.topnav a{padding:8px 0 10px}}</style>
 </head>
 <body>
+<nav class="topnav" aria-label="Site"><div class="wrap"><b>Ryan Pieters</b><a href="/references/" aria-current="page">References</a><a href="/about/">About</a><a href="/recognition/">Recognition</a><a href="/news/">In the news</a></div></nav>
 <header class="band">
  <div class="wrap hero">
   <div>
