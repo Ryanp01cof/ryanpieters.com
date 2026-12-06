@@ -33,7 +33,7 @@ header.band{background:var(--navy);color:#fff;padding-bottom:clamp(36px,5vw,72px
 .portrait{position:relative;justify-self:center}
 .portrait img{display:block;width:280px;height:280px;border-radius:50%;object-fit:cover;border:6px solid var(--gold);box-shadow:0 24px 50px rgba(0,0,0,.35)}
 nav.band{padding-top:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}
-.refs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .refs a{display:block;text-decoration:none;padding:12px 14px;border:1px solid var(--line);border-radius:12px;min-height:44px;background:var(--card)}
 .refs a:hover,.refs a:focus-visible{border-color:var(--gold);outline:none}
 .refs b{display:block;font:700 15px/1.25 Montserrat,sans-serif}
@@ -55,7 +55,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
 .foot b{font:700 18px Montserrat,sans-serif;color:#fff}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none}
-@media(max-width:860px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}.refs a:last-child{grid-column:1/-1}}
+@media(max-width:860px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.portrait{order:-1;justify-self:start}.portrait img{width:150px;height:150px;border-width:4px}}
 @media (prefers-reduced-motion:no-preference){article{transition:border-color .3s}article:target{border-color:var(--gold)}}
 </style>
@@ -87,7 +87,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 
 <main class="band">
  <div class="wrap">
-  <p class="intro">Five people who worked with Ryan or for him, in their own words. These are their LinkedIn recommendations, reproduced in full and unedited.</p>
+  <p class="intro">Six people who worked with Ryan or for him, in their own words. These are their LinkedIn recommendations, reproduced in full and unedited.</p>
   <div id="letters"></div>
   <p class="verify">Worked with Ryan? <a href="/recommend/">Add your recommendation</a>.</p>
   <p class="verify" style="margin-top:8px">Every LinkedIn recommendation can be checked on LinkedIn: <a href="https://www.linkedin.com/in/ryanpieters/details/recommendations/" target="_blank" rel="noopener">linkedin.com/in/ryanpieters</a></p>
@@ -108,6 +108,16 @@ const R=[
   text:["I worked with Ryan on the Africa and International executive teams at Heineken and Distell and saw firsthand his ability to turn bold ambitions into concrete outcomes.",
   "He pairs decisive judgment with genuine humility, inspiring teams to perform under pressure while maintaining high morale. Ryan creates disciplined, accountable groups, clears obstacles that slow progress, and steers major strategic transformations to timely, measurable outcomes. He is skilled at aligning stakeholders, simplifying trade‑offs, and driving practical solutions that deliver commercial impact.",
   "I highly recommend him for senior operational or advisory roles and engagements where organisations require seasoned leadership to scale operations, improve commercial performance, and lead strategic transformation while building lasting capability."]},
+ {id:"wade",name:"Wade O'Connor",now:"Head of Sales and Marketing, Titan Marketing (South Africa and Zambia)",rel:"Reported to Ryan directly",date:"December 2026",
+  text:["Throughout my professional career, I have had the privilege of working with some exceptional leaders, but few have had as profound an impact on my personal and professional development as Ryan Pieters.",
+  "Having reported directly to Ryan during our time at SAB and Distell, I experienced first-hand what world-class leadership looks like. His ability to combine strategic thinking, commercial acumen, operational excellence and genuine people development sets him apart as an exceptional business leader.",
+  "Ryan has an incredible ability to see the bigger picture while understanding the importance of execution on the ground. His knowledge of the FMCG industry, route-to-market strategies, commercial transformation and navigating complex international markets is outstanding.",
+  "However, what truly differentiates Ryan is his ability to develop people. He challenges conventional thinking, encourages ownership, empowers his teams and instils a culture of accountability, continuous improvement and excellence. He sees potential in people, sometimes before they recognise it in themselves, and gives them the confidence and opportunity to realise it.",
+  "One of Ryan's leadership philosophies that has stayed with me throughout my career is simple yet incredibly powerful: \u201cBe better than yesterday.\u201d It is a principle I continue to live by and have passed on to the many individuals and teams I have had the privilege of leading across different businesses and markets.",
+  "Beyond his commercial capabilities, Ryan leads with humility, authenticity, integrity and respect. He understands that sustainable business success is not simply about delivering numbers, but about building strong teams, developing future leaders and creating a culture in which people can thrive.",
+  "I am incredibly grateful to have had Ryan as a leader, mentor and, ultimately, a dear friend. His influence extends far beyond our time working together, and many of the leadership principles I apply today are a direct result of his guidance and belief in me.",
+  "I would wholeheartedly recommend Ryan to any organisation seeking a transformational executive with exceptional commercial expertise, strategic vision and the ability to inspire people to deliver extraordinary results.",
+  "A world-class leader, an exceptional mentor and an even better human being."]},
  {id:"kimesh",name:"Kimesh Naidoo CA(SA)",now:"Commercial Director, Southern and East Africa",rel:"Worked with Ryan on the same team",date:"April 17, 2026",
   text:["Ryan Pieters is a strategic leader in the FMCG environment with an extensive track record in business leadership, organizational development and turnaround strategy development & delivery. Ryan has extensive expertise spanning complex and deeply competitive African and Asian markets. Ryan is also renowned for his meticulous data-driven insights, which he uses to develop innovative strategies to deliver transformational performance. Ryan is adept at leading high-performance teams and driving impactful sales and distribution strategies, with a strong focus on aligning business objectives to routine actions resulting in maximizing profitability. An additional great strength that Ryan has relates to his focuss People Development and ensuring that everyone from shop floor all the way to his leadership team are continuously growing and developing based on his coaching and leadership. Ryan is an exceptional leader who has proved himself time and again and continues to develop and enhance himself daily."]},
  {id:"andre",name:"Andre Beyers",now:"General Manager (Business / Commercial)",rel:"Reported to Ryan directly",date:"April 20, 2026",
