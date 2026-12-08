@@ -60,6 +60,9 @@ section+section{margin-top:clamp(30px,4vw,48px)}
 :root[data-theme=dark] .facts strong{color:#f3e2a8}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .facts strong{color:#f3e2a8}}
 .facts span{font-size:14.5px;color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:clamp(20px,4vw,48px);align-items:center}
+.portrait{width:190px;height:auto;border-radius:16px;border:3px solid var(--gold);display:block}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.portrait{width:140px;order:-1}}
 .note{font-size:14.5px;color:var(--mut);border-left:3px solid var(--line);padding-left:12px}
 footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
@@ -72,7 +75,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 </head>
 <body>
 <nav class="topnav" aria-label="Site"><div class="wrap"><b>Ryan Pieters</b><a href="/references/">References</a><a href="/about/" aria-current="page">About</a><a href="/recognition/">Recognition</a><a href="/news/">In the news</a></div></nav>
-<header class="band"><div class="wrap"><h1>About Ryan</h1><p class="sub">Route-to-market and turnaround executive · Founder, Glidepath Consulting</p></div></header>
+<header class="band"><div class="wrap hero"><div><h1>About Ryan</h1><p class="sub">Route-to-market and turnaround executive · Founder, Glidepath Consulting</p></div><img class="portrait" src="/img/ryan-pieters.jpg" alt="Ryan Pieters" width="500" height="600"></div></header>
 <main class="band"><div class="wrap">
 
 <section>
