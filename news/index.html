@@ -53,12 +53,17 @@ section+section{margin-top:clamp(30px,4vw,48px)}
 .vals div{border-top:3px solid var(--gold);padding-top:10px}
 .vals b{font:700 16px Montserrat,sans-serif}
 .vals p{font-size:15px;margin:4px 0 0}
+.rec{margin:0;padding:0;list-style:none}.rec li{padding:12px 0;border-bottom:1px solid #e3e7ee;font-size:15.5px}.rec b{font-family:Montserrat,sans-serif}.rec a{white-space:nowrap}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:0;padding:0;list-style:none}
 .facts li{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
 .facts strong{display:block;font:800 26px/1.1 Montserrat,sans-serif;color:var(--navy)}
 :root[data-theme=dark] .facts strong{color:#f3e2a8}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .facts strong{color:#f3e2a8}}
 .facts span{font-size:14.5px;color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(20px,4vw,48px);align-items:center}
+.portrait{width:100%;height:auto;border-radius:16px;border:3px solid var(--gold);display:block;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.portrait{order:-1}}
+.sig{display:flex;align-items:center;gap:14px}.sig img{width:64px;height:64px;border-radius:50%;border:2px solid var(--gold);flex:none}
 .note{font-size:14.5px;color:var(--mut);border-left:3px solid var(--line);padding-left:12px}
 footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
@@ -71,7 +76,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 </head>
 <body>
 <nav class="topnav" aria-label="Site"><div class="wrap"><b>Ryan Pieters</b><a href="/references/">References</a><a href="/about/">About</a><a href="/recognition/">Recognition</a><a href="/news/" aria-current="page">In the news</a></div></nav>
-<header class="band"><div class="wrap"><h1>In the news</h1><p class="sub">Press coverage of the business Ryan led in Africa.</p></div></header>
+<header class="band"><div class="wrap"><div><h1>In the news</h1><p class="sub">Press coverage of the business Ryan led in Africa.</p></div></div></header>
 <main class="band"><div class="wrap">
 
 <div class="feat">
@@ -93,7 +98,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 <div class="cards"><div class="card"><div class="k">Distell results, JSE filing · 24 August 2022</div><h3>Reviewed Group Results for the year to 30 June 2022</h3><p>Route-to-market investment grew Distell’s Africa customer footprint by a further 48% in the year; revenue in focus markets outside SACU up 16.0%, led by Mozambique, Zambia, Tanzania and Nigeria.</p><a class="go" href="https://senspdf.jse.co.za/documents/2022/JSE/ISSE/DGHE/DGHFY22.pdf" target="_blank" rel="noopener">Read it →</a></div><div class="card"><div class="k">Distell results, JSE filing · 26 August 2021</div><h3>Reviewed Group Results for the year to 30 June 2021</h3><p>Reports that Distell Africa surpassed its target of growing its overall Africa customer base to 48,000 outlets. The accompanying investor presentation shows the sales-service outlet universe growing from 10,500 in 2019 to 48,000 in 2021.</p><a class="go" href="https://senspdf.jse.co.za/documents/2021/JSE/ISSE/DGHE/DGHFY21.pdf" target="_blank" rel="noopener">Read it →</a></div><div class="card"><div class="k">Business Day · 24 February 2021</div><h3>Distell’s bet on Africa pays off as half-year profit rises</h3><p>Half-year profit up 14.1%, with markets in the rest of Africa growing revenue 19.9% and volumes 20.3%, led by Kenya, Nigeria and Mozambique; investment in people, systems and skills took the customer footprint from 9,000 to 37,500 outlets in two years.</p><a class="go" href="https://www.businessday.co.za/bd/companies/retail-and-consumer/2021-02-24-distells-bet-on-africa-pays-off-as-half-year-profit-rises/" target="_blank" rel="noopener">Read it →</a></div><div class="card"><div class="k">Business Day · 3 February 2021</div><h3>Distell aims to increase its Africa outlets</h3><p>Distell’s products reached 37,500 outlets in the rest of Africa, up from 9,000 two years earlier, with a target of 250,000; revenue up a third in Mozambique, 22.9% in Nigeria and 17% in Kenya. Subscribers only.</p></div><div class="card"><div class="k">Sunday Times · 30 August 2020</div><h3>Distell’s toast to growth in Africa</h3><p>How growth outside South Africa was carrying Distell’s results.</p><a class="go" href="https://www.pressreader.com/south-africa/sunday-times-1107/20200830/282402696771728" target="_blank" rel="noopener">Read it →</a></div><div class="card"><div class="k">Moneyweb (Reuters) · 27 February 2020</div><h3>Distell to consider Mozambique expansion</h3><p>Distell weighs further investment in Mozambique as part of its plan to expand across Africa.</p><a class="go" href="https://www.moneyweb.co.za/news/companies-and-deals/distell-to-consider-mozambique-expansion/" target="_blank" rel="noopener">Read it →</a></div><div class="card"><div class="k">Daily Maverick · 29 August 2019</div><h3>Distell’s African cylinders are firing</h3><p>Full-year results, with growth in the rest of Africa offsetting a softer South African market.</p><a class="go" href="https://www.dailymaverick.co.za/article/2019-08-29-distells-african-cylinders-are-firing/" target="_blank" rel="noopener">Read it →</a></div><div class="card"><div class="k">IOL Business Report · 29 August 2019</div><h3>Strong African momentum drives Distell’s growth</h3><p>Distell’s full-year results and the contribution of its African markets.</p><a class="go" href="https://www.iol.co.za/business-report/companies/strong-african-momentum-drives-distells-growth-31465794" target="_blank" rel="noopener">Read it →</a></div></div>
 
 </div></main>
-<footer class="band"><div class="wrap foot"><div><b>Ryan Pieters</b><br>Atlanta, Georgia · ryanpieters.za@gmail.com · <a href="https://www.linkedin.com/in/ryanpieters/" target="_blank" rel="noopener">linkedin.com/in/ryanpieters</a></div>
+<footer class="band"><div class="wrap foot"><div class="sig"><img src="/img/ryan-pieters-avatar.jpg" alt="" width="64" height="64"><div><b>Ryan Pieters</b><br>Atlanta, Georgia · ryanpieters.za@gmail.com · <a href="https://www.linkedin.com/in/ryanpieters/" target="_blank" rel="noopener">linkedin.com/in/ryanpieters</a></div></div>
 <div class="acts"><a class="btn" href="https://calendly.com/ryanpieters-za" target="_blank" rel="noopener">Book a conversation</a><a class="btn ghost light" href="mailto:ryanpieters.za@gmail.com">Email Ryan</a></div></div></footer>
 </body>
 </html>
