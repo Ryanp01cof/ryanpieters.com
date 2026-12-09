@@ -53,12 +53,17 @@ section+section{margin-top:clamp(30px,4vw,48px)}
 .vals div{border-top:3px solid var(--gold);padding-top:10px}
 .vals b{font:700 16px Montserrat,sans-serif}
 .vals p{font-size:15px;margin:4px 0 0}
+.rec{margin:0;padding:0;list-style:none}.rec li{padding:12px 0;border-bottom:1px solid #e3e7ee;font-size:15.5px}.rec b{font-family:Montserrat,sans-serif}.rec a{white-space:nowrap}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:0;padding:0;list-style:none}
 .facts li{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
 .facts strong{display:block;font:800 26px/1.1 Montserrat,sans-serif;color:var(--navy)}
 :root[data-theme=dark] .facts strong{color:#f3e2a8}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .facts strong{color:#f3e2a8}}
 .facts span{font-size:14.5px;color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(20px,4vw,48px);align-items:center}
+.portrait{width:100%;height:auto;border-radius:16px;border:3px solid var(--gold);display:block;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.portrait{order:-1}}
+.sig{display:flex;align-items:center;gap:14px}.sig img{width:64px;height:64px;border-radius:50%;border:2px solid var(--gold);flex:none}
 .note{font-size:14.5px;color:var(--mut);border-left:3px solid var(--line);padding-left:12px}
 footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
@@ -71,7 +76,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 </head>
 <body>
 <nav class="topnav" aria-label="Site"><div class="wrap"><b>Ryan Pieters</b><a href="/references/">References</a><a href="/about/">About</a><a href="/recognition/" aria-current="page">Recognition</a><a href="/news/">In the news</a></div></nav>
-<header class="band"><div class="wrap"><h1>Recognition</h1><p class="sub">Honors and awards from more than two decades of leadership.</p></div></header>
+<header class="band"><div class="wrap"><div><h1>Recognition</h1><p class="sub">Honors and awards from more than two decades of leadership.</p></div></div></header>
 <main class="band"><div class="wrap">
 
 <div class="feat seal"><img src="/img/marquis-distinguished-leaders-2026.jpg" alt="Marquis Who’s Who Distinguished Leaders 2026 seal" width="220" height="220"><div>
@@ -83,7 +88,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 <div class="cards"><div class="card"><div class="k">2025</div><h3>Marquis Who’s Who listee</h3><p>Recognized for excellence in leadership, strategic growth and organizational transformation.</p><a class="go" href="https://www.24-7pressrelease.com/press-release/529026/marquis-whos-who-honors-ryan-pieters-for-excellence-in-leadership-strategic-growth-and-organizational-transformation" target="_blank" rel="noopener">Read the announcement →</a></div><div class="card"><div class="k">2022</div><h3>Managing Director’s Award, Individual (Gold)</h3><p>Distell Group, Africa.</p></div><div class="card"><div class="k">2020</div><h3>Accenture Rising Star Awards: top 10 semi-finalist</h3><p>Manufacturing & FMCG category.</p><a class="go" href="https://www.youtube.com/watch?v=zRV7fUOOKTI" target="_blank" rel="noopener">Watch the announcement →</a></div><div class="card"><div class="k">2003 – 2016</div><h3>South African Breweries awards</h3><p>Managing Director’s Award for extraordinary achievement in distribution, Isando Depot (2010); Silver Awards for extraordinary achievement in distribution at Chamdor (2006), Wadeville (2008) and Isando (2010) depots, and in sales, West region (2003); Serious Play Award for Innovation, West region (2003); Operations Academy Special Award (2005); Most Improved District (2015); long-service awards for 10 and 15 years. Formally assessed competent against SAB’s Sales Representative (2002), Distribution Controller (2005), Distribution Manager (2006) and Depot Manager (2009) standards.</p></div></div>
 
 </div></main>
-<footer class="band"><div class="wrap foot"><div><b>Ryan Pieters</b><br>Atlanta, Georgia · ryanpieters.za@gmail.com · <a href="https://www.linkedin.com/in/ryanpieters/" target="_blank" rel="noopener">linkedin.com/in/ryanpieters</a></div>
+<footer class="band"><div class="wrap foot"><div class="sig"><img src="/img/ryan-pieters-avatar.jpg" alt="" width="64" height="64"><div><b>Ryan Pieters</b><br>Atlanta, Georgia · ryanpieters.za@gmail.com · <a href="https://www.linkedin.com/in/ryanpieters/" target="_blank" rel="noopener">linkedin.com/in/ryanpieters</a></div></div>
 <div class="acts"><a class="btn" href="https://calendly.com/ryanpieters-za" target="_blank" rel="noopener">Book a conversation</a><a class="btn ghost light" href="mailto:ryanpieters.za@gmail.com">Email Ryan</a></div></div></footer>
 </body>
 </html>
