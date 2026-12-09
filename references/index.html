@@ -87,7 +87,7 @@ footer.band{background:var(--navy);color:#dfe5f2;margin-top:clamp(36px,5vw,64px)
 
 <main class="band">
  <div class="wrap">
-  <p class="intro">Eight people who worked with Ryan or for him, in their own words. These are their LinkedIn recommendations, reproduced in full and unedited.</p>
+  <p class="intro">Nine people who worked with Ryan or for him, in their own words. Eight are LinkedIn recommendations and one was sent to Ryan directly. All are reproduced in full and unedited.</p>
   <div id="letters"></div>
   <p class="verify">Worked with Ryan? <a href="/recommend/">Add your recommendation</a>.</p>
   <p class="verify" style="margin-top:8px">Every LinkedIn recommendation can be checked on LinkedIn: <a href="https://www.linkedin.com/in/ryanpieters/details/recommendations/" target="_blank" rel="noopener">linkedin.com/in/ryanpieters</a></p>
@@ -137,11 +137,13 @@ const R=[
   text:["I had the privilege of working closely with Pieters during a defining period in my career, as I transitioned from IT into a challenging HR development role (Project Novo). Pieters’ impact on my growth was both significant and lasting.",
   "Pieters brings a rare blend of strategic vision and authentic leadership. He consistently challenges conventional thinking, pushes boundaries, and—most importantly—invests deeply in people. Through his coaching and mentorship, he helped me expand my perspective, build confidence, and lead with greater clarity and intent.",
   "What stands out most is his ability to unlock potential. He creates an environment where individuals are both supported and challenged to perform at their best, while driving meaningful change across teams and functions.",
-  "As Pieters builds momentum with Glidepath Consulting in the United States, I have no doubt he will bring immense value to any organization he partners with, especially with his ability to lead in uncertain times. I would highly recommend Pieters to anyone seeking a leader who can drive transformation while developing people in a way that is both sustainable and enduring."]}
+  "As Pieters builds momentum with Glidepath Consulting in the United States, I have no doubt he will bring immense value to any organization he partners with, especially with his ability to lead in uncertain times. I would highly recommend Pieters to anyone seeking a leader who can drive transformation while developing people in a way that is both sustainable and enduring."]},
+ {id:"amusaa",name:"Amusaa Zaza",now:"Trade Marketing Manager",rel:"Reported to Ryan directly",date:"December 9, 2026",via:"Sent directly to Ryan through ryanpieters.com",
+  text:["We worked on building the Zambian business of the parents company Distell. We started with 4 staff with a remote work site and by 2023 we had 20 happy staff who were enthusiastic about growing the business further.", "Ryan is a believer of the philosophy of 'Be Better Than Yesterday.' This helped me and my team focus on improving our art of delivering positive results for the business making our market the best performing from 2021 to 2023."]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById('refs').innerHTML=R.map(r=>`<a href="#${r.id}"><b>${esc(r.name.replace(' CA(SA)',''))}</b><span>${esc(r.rel)}</span></a>`).join('');
-document.getElementById('letters').innerHTML=R.map(r=>`<article id="${r.id}"><h2>${esc(r.name)}</h2><p class="who">${esc(r.now)}</p><span class="rel">${esc(r.rel)}</span>${r.text.map(t=>`<p>${esc(t)}</p>`).join('')}</article>`).join('');
+document.getElementById('letters').innerHTML=R.map(r=>`<article id="${r.id}"><h2>${esc(r.name)}</h2><p class="who">${esc(r.now)}</p><span class="rel">${esc(r.rel)}</span>${r.text.map(t=>`<p>${esc(t)}</p>`).join('')}${r.via?`<p class="when">${esc(r.via)}</p>`:''}</article>`).join('');
 }
 </script>
 </body>
