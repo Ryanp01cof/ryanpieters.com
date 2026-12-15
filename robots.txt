@@ -1,11 +1,4 @@
-User-agent: LinkedInBot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: WhatsApp
-Allow: /
-
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://ryanpieters.com/sitemap.xml
